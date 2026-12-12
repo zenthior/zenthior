@@ -31,7 +31,7 @@ Independent project creator from Türkiye. I turn ideas into software, system to
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zenthior&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=false&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=FFB454&amp;text_color=C9D1D9&amp;icon_color=FFB454" alt="GitHub statistics" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=zenthior&amp;theme=dark&amp;hide_border=false&amp;border=30363D&amp;background=0D1117&amp;ring=FFB454&amp;fire=FFB454&amp;currStreakLabel=FFB454" alt="GitHub contribution streak" width="48%" />
+
 </p>
 
 <p align="center"><a href="https://github.com/zenthior#contribution-calendar">View contribution activity on GitHub</a></p>
