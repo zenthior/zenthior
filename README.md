@@ -17,7 +17,6 @@ Independent project creator from Türkiye. I turn ideas into software, system to
 
 <p align="center">
   <img src="./westo-card.png" width="48%" alt="WESTO — Adaptive Windows performance and optimization suite. In development." />
-  <img src="./black-array-card.png" width="48%" alt="BLACK ARRAY — Browser-based space game project." />
 </p>
 
 ## Tech Stack
