@@ -35,5 +35,3 @@ Independent project creator from Türkiye. I turn ideas into software, system to
 </p>
 
 ---
-
-<p align="center"><em>Always building. Always improving.</em></p>
