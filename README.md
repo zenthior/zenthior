@@ -13,7 +13,6 @@ I turn ideas into software projects, with a focus on product design, system perf
 | Project | Direction |
 | :--- | :--- |
 | **WESTO** | Adaptive Windows performance and system optimization — in development. |
-| **Black Array** | A browser-based space game concept. |
 | **ZentProje** | My independent project identity. |
 
 ## 03 / technologies & tools
